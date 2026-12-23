@@ -1,8 +1,12 @@
 # VoiceCore | ESP32-S3 AI Voice Assistant
 
-[![VoiceCore voice assistant hardware and speech pipeline](docs/cover.jpg)](docs/voicecore.mp4)
+![VoiceCore voice assistant hardware and speech pipeline](docs/cover.jpg)
 
-**[Watch the hardware demo with sound](docs/voicecore.mp4)** · The recording captures a spoken question and the start of the synthesized answer. The wait is shortened and the recording ends before the full answer.
+### Hardware demo · Play with sound
+
+https://github.com/user-attachments/assets/364bebb8-b61b-480e-8faa-0899704a7880
+
+The recording captures a spoken question and the start of the synthesized answer. The wait is shortened and the recording ends before the full answer.
 
 How can a small microcontroller handle a spoken conversation? I built VoiceCore to capture speech, buffer a recording in PSRAM, send it over Wi-Fi and play the answer through a speaker. The ESP32-S3 handles audio and device control. Groq services handle speech recognition, language generation and text-to-speech. A network connection is required.
 
